@@ -23,7 +23,8 @@ function Login() {
         Save YouTube videos. Watch when you're ready.
       </p>
 
-      <a href="http://localhost:5000/api/auth/google" style={{ textDecoration: 'none' }}>
+      <a href={`${import.meta.env.VITE_API_URL}/api/auth/google`}>
+
         <button style={{
           display: 'flex',
           alignItems: 'center',

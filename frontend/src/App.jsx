@@ -4,7 +4,7 @@ import axios from 'axios'
 import Login from './pages/Login'
 import Home from './pages/Home'
 
-axios.defaults.baseURL = 'http://localhost:5000'
+axios.defaults.baseURL = import.meta.env.VITE_API_URL
 axios.defaults.withCredentials = true
 
 function App() {
